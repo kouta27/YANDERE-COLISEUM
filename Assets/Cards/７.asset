@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f97ed508aab83e149b186e03cef02988, type: 3}
+  m_Name: "\uFF17"
+  m_EditorClassIdentifier: 
+  cardName: "007\u840C\u68EE\u30AF\u30E9\u30E9"
+  cardType: 0
+  attack: 1
+  defense: 0
+  skillEffect: "\u30E1\u30F3\u30D8\u30E9\u30BE\u30FC\u30F3\u306B\u30AA\u30E2\u30C6\u8868\u793A\u306E\u300C\u3082\u3048\u3053\u30A2\u30A4\u30D3\u30FC\u300D\u304C\u3044\u308B\u3068\u304D\u3001\u3053\u306E\u30AB\u30FC\u30C9\u306E\u653B\u6483\u529B\u306F4\u306B\u306A\u308B\u3002\u305F\u3060\u3057\u3001\u3053\u306E\u72B6\u614B\u3067\u653B\u6483\u3057\u305F\u3068\u304D\u3001\u300C\u3082\u3048\u3053\u30A2\u30A4\u30D3\u30FC\u300D\u3092\u304A\u5893\u306B\u9001\u308B"
+  status: "\u30E1\u30F3\u30D8\u30E9\u30D5\u30EC\u30B7\u30A2"
+  image: {fileID: 21300000, guid: 687fb967d75f9744ba97b96df2cd71f9, type: 3}
+  isFaceDown: 0
